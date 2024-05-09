@@ -31,3 +31,8 @@ Minimum profit percentage on each trade. This can become more due to trailing se
 
 ### Distance and Wiggle
 Sunflow can use multiple methods to calculate trigger price distance. Trigger price distance is the distance in percentage between the order and the price. When the trigger price is hit, the order will be executed, making it a conditional order. Sunflow is programmed to use trailing buy and sell orders which will allow the order to move along with the price of the symbol. For buy it floats on top of the order, for sell vice versa. A nice explanation can be found here: https://www.youtube.com/watch?v=-4dIZPhm0uo
+
+Fixed is a fixed percentage Sunflow will keep as distance. EMA uses an exponential mean average calculation to set the distance, EMA tends to give priority to the last price data making it more flexible. Wave following the movement of the price, when price is more volatile, wave will be set to a higher value. The spot setting follows the spot price more closely and factors in a risc premium, the more possible profit, the higher the distance will be. In backtesting wave seems to give the best result for the fewest bags.
+
+### Multiplier
+By default Sunflow sets orders at the minimum order value of the symbol. You can multiply this value here to force Sunflow to set orders with a larger quantity.
