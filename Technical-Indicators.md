@@ -8,7 +8,7 @@ indicators_enabled  = False        # Use technical indicators as buy indicator
 indicators_minimum  = -0.40        # Minimum advice value
 indicators_maximum  = +0.60        # Maximum advice value
 ```
-Now consider how the value of an asset moves and imagine it is a perfect sinus wave.
+Now consider how the value of an asset moves and imagine it is a perfect sinus wave. Imagine your are looking at the chart of a symbol, where the value moves up and down.
 ![image](https://github.com/user-attachments/assets/d7944200-2343-4275-b81c-9715a5c24548)
 
 ### Example tops and bottoms
