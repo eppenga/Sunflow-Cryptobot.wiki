@@ -22,3 +22,6 @@ When you set the technical indicators advice value between 0.00 and +1.00 Sunflo
 When you set the minimum to -0.50 and the maximum to +0.50 Sunflow will depict the behavior as shown below, only trying to buy in the blue areas. This is typical behavior for a grid bot, trying to buy when the price is ranging.
 
 ![image](https://github.com/user-attachments/assets/4ea2fb3c-659d-4b24-a488-33a37d794e44)
+
+## Summary
+Technical indicators can be used by Sunflow to determine where to buy on the wave that an asset creates. It is not capable of determining the direction of a wave, does the asset go down in value, or does it go up. 
