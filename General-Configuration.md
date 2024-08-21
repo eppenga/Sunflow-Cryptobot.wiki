@@ -1,8 +1,6 @@
 Welcome to the Sunflow-Cryptobot wiki!
 
-# Configuration
-
-## Default values
+# Default values
 
     symbol             = "OPUSDT"     # Symbol bot used for trading
     interval_1         = 1            # Klines timeframe default interval
